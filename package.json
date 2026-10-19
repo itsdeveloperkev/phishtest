@@ -1,0 +1,19 @@
+{
+  "name": "checkin",
+  "version": "1.0.0",
+  "description": "Personal one-time check-in links, backed by a Cloudflare Worker + D1, managed by a small Python CLI.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/itsdeveloperkev/phishtest.git"
+  },
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "d1",
+    "check-in"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^4.151.1"
+  }
+}
